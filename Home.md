@@ -1,9 +1,4 @@
 # Trouble Shooting
-<br>
-<br>
-<br>
-<br>
-<br>
 ## 1. 머신러닝 run_cat.py 파일 import 문제 발생
 
 ### - 함수형으로 변경하여 출력하기 전 이미지 형태를 SVG로 변경하여 해결
