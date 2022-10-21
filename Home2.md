@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/113072964/197094845-2898d990-ef69-4e20-82fa-116f764b57e9.png)
 <br>
 <br>
-<br>
+<br>https://github.com/sparta-A5/Django-MachineLearning/wiki/_new
 <br>
 <br>
 ## 2. 빈 폴더는 push에서 제외되는 문제 발생
