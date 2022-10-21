@@ -1,4 +1,4 @@
-# 트러블 슈팅
+# Title : 트러블 슈팅
 <br>
 
 ## 1. 머신러닝 run_cat.py 파일 import 문제 발생
